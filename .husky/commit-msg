@@ -1,0 +1,8 @@
+echo ""
+echo "🔒 Commit message format is enforced!"
+echo "✅ Use format: type(scope?): message"
+echo "🔧 Example: feat(login): add login form validation feature"
+echo "🔹 Valid types: ci, chore, docs, feat, fix, perf, refactor, revert, style, test"
+echo ""
+
+pnpm dlx commitlint --edit .git/COMMIT_EDITMSG
