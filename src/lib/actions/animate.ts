@@ -55,7 +55,7 @@ export function animateAccessible(
 	options: AnimationOptions
 ): { destroy?: () => void } {
 	if (prefersReducedMotion()) {
-		const finalState: Record<string, any> = { ...options };
+		const finalState: Record<string, string> = { ...options };
 		delete finalState.type;
 		delete finalState.duration;
 		delete finalState.delay;
